@@ -1,0 +1,46 @@
+.main{
+    text-align: center;
+    width: 600px;
+    height: 400px;
+}
+.text{
+    background-color: rgb(104, 17, 17);
+    color: white;
+}
+.box{
+    margin-right: 6%;
+    padding-bottom: 20px;
+}
+input{
+    background-color: rgb(104, 17, 17);
+    padding: 7px;
+    width: 70%;
+    border: 1px solid white;
+    border-right: none;
+    color: white;
+}
+#btn{
+    color: white;
+    background-color: rgb(104, 17, 17);
+    margin-left: -40px;
+    height: 31px;
+    width: 100px;
+    border: 1px solid white;
+    border-left: none;
+}
+p{
+    margin: 0;
+    padding: 2%;
+    background-color: rgb(5, 5, 5);
+    display: inline-block;
+    display: flex;
+    color: white;
+}
+button{
+    background-color: rgb(104, 17, 17);
+    border: none;
+    height: 43px;
+    width: 43px;
+    margin-left: 30.5%;
+    position: absolute;
+}
